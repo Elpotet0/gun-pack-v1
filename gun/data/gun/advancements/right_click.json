@@ -1,0 +1,26 @@
+{
+  "criteria": {
+    "requirement": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:arrow"
+          ],
+          "components": {
+            "minecraft:food": {
+              "nutrition": 0,
+              "saturation": 0,
+              "can_always_eat": true,
+              "eat_seconds": 1000000
+              
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "gun:input/right_click"
+  }
+}
